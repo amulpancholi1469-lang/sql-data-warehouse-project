@@ -26,9 +26,11 @@ GO
 --Create Database 'Datawarehouse'
 
 CREATE DATABASE DataWarehouse;
-
+GO
+	
 USE DataWarehouse;
-
+GO
+	
 CREATE SCHEMA bronze;
 GO
 CREATE SCHEMA silver;
